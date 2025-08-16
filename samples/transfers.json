@@ -1,0 +1,29 @@
+[
+  {
+    "wallet_address": "0xW1",
+    "token": "ethereum",
+    "amount": "0.5",
+    "timestamp": 1749321000,
+    "block_number": 100,
+    "tx_index": 0,
+    "log_index": 0
+  },
+  {
+    "wallet_address": "0xW1",
+    "token": "ethereum",
+    "amount": "1.25",
+    "timestamp": 1749495000,
+    "block_number": 102,
+    "tx_index": 0,
+    "log_index": 0
+  },
+  {
+    "wallet_address": "0xW2",
+    "token": "usdc",
+    "amount": "500",
+    "timestamp": 1749409000,
+    "block_number": 101,
+    "tx_index": 0,
+    "log_index": 0
+  }
+]

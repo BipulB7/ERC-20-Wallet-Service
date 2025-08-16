@@ -1,0 +1,9 @@
+### Scope: simple manual checks once implemented
+
+GET http://localhost:8000/health
+
+# After seeding & implementing:
+GET http://localhost:8000/balance?wallet=0xA1&as_of=2025-06-12T00:00:00Z
+
+# With staleness rule:
+GET http://localhost:8000/balance?wallet=0xA1&as_of=2025-06-12T00:00:00Z&stale_seconds=86400

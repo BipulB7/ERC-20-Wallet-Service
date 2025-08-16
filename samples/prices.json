@@ -1,0 +1,15 @@
+{
+  "ethereum": {
+    "prices": [
+      { "timestamp": 1749235200, "price": 2600.0 },
+      { "timestamp": 1749321600, "price": 2550.0 },
+      { "timestamp": 1749494400, "price": 2620.0 }
+    ]
+  },
+  "usdc": {
+    "prices": [
+      { "timestamp": 1749235200, "price": 1.0 },
+      { "timestamp": 1749494400, "price": 1.0 }
+    ]
+  }
+}
